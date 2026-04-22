@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FP Tools | Марчук Богдан</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-wrapper">
+        <header class="top-bar">
+            <div class="logo">FP.Library</div>
+            <div class="user">Розробник: Марчук Б. (ПР №8)</div>
+        </header>
+
+        <main class="content">
+            <section class="panel">
+                <div class="panel-header">1. Трансформація масивів (customMap, customFilter, customReduce)</div>
+                <div class="panel-body">
+                    <p class="data-source">База зарплат: [1200, 800, 3000, 1500, 950]</p>
+                    <div class="actions">
+                        <button id="runMap">Індексація +10% (Map)</button>
+                        <button id="runFilter">Вищі за 1000 (Filter)</button>
+                        <button id="runReduce">Загальний фонд (Reduce)</button>
+                    </div>
+                    <div id="resArrays" class="result-box">-</div>
+                </div>
+            </section>
+
+            <section class="panel">
+                <div class="panel-header">2. Композиція (Compose)</div>
+                <div class="panel-body">
+                    <p class="data-source">Завдання: Очистити текст від пробілів -> В нижній регістр -> Додати хештег</p>
+                    <div class="actions">
+                        <button id="runCompose">Обробити: "  JavaScript СИЛА  "</button>
+                    </div>
+                    <div id="resCompose" class="result-box">-</div>
+                </div>
+            </section>
+
+            <section class="panel">
+                <div class="panel-header">3. Каррінг (Curry) та Часткове застосування (Partial)</div>
+                <div class="panel-body">
+                    <p class="data-source">Функція конвертації валют</p>
+                    <div class="actions">
+                        <button id="runCurry">Curry: З Доларів у Гривні (Курс 39.5)</button>
+                        <button id="runPartial">Partial: З Євро у Гривні (Курс 42.0)</button>
+                    </div>
+                    <div id="resCurry" class="result-box">-</div>
+                </div>
+            </section>
+
+            <section class="panel">
+                <div class="panel-header">4. Мемоізація (Кешування результатів)</div>
+                <div class="panel-body">
+                    <p class="data-source">Обчислення 40-го числа Фібоначчі (важкий процес)</p>
+                    <div class="actions">
+                        <button id="runMemoCalc" class="btn-primary">Обчислити (Перший раз)</button>
+                        <button id="runMemoCache" class="btn-success">Отримати з кешу</button>
+                    </div>
+                    <div id="resMemo" class="result-box">-</div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
